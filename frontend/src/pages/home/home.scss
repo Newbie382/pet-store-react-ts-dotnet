@@ -1,0 +1,16 @@
+@import '../../mixins';
+
+.home {
+    @include main-style();
+
+    h1 {
+        color: rgb(20, 4, 48);
+        margin-bottom: 2rem;
+    }
+    img {
+        margin-top: 2rem;
+        width: 350px;
+        max-width: 95%;
+        height: auto;
+    }
+}
